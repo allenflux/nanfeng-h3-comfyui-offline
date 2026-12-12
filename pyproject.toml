@@ -1,0 +1,14 @@
+[project]
+name = "nanfeng-h3-comfyui-offline"
+description = "Offline-ready, memory-guarded repackaging of nanfeng-h3-comfyui with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/nanfeng-h3-comfyui-offline"
+Upstream = "https://github.com/wwjjqq888888-pixel/nanfeng-h3-comfyui.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "nanfeng-h3-comfyui (Offline)"
+Icon = ""
