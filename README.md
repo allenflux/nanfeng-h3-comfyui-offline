@@ -1,25 +1,20 @@
-# nanfeng h3 comfyui
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="Nanfeng H3 · 对齐多张参考图的尺寸与视频画布"></h1>
+
+<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/174-h3-long-edge.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
 
 为 MiniMax H3 多参考视频生成准备画布、音频长度和参考条件。放大潜空间后可以重建参考条件，并在切换模型前清理缓存以控制内存峰值。
 
-[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/174-h3-long-edge.json)　·　[打包说明](PACKAGING.md)　·　[原版说明](#original)
-
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["载入参考图像"] --> B["限制图像长边"] --> C["对齐画布尺寸"] --> D["准备多参考生成条件"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![载入参考图像 → 限制图像长边 → 对齐画布尺寸 → 准备多参考生成条件](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **1.0.3**　·　**27** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install nanfeng-h3-comfyui-offline@1.0.3 --mode local --no-deps --exit-on-fail
@@ -31,7 +26,7 @@ comfy node install nanfeng-h3-comfyui-offline@1.0.3 --mode local --no-deps --exi
 
 ## 节点索引
 
-点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
 
 | 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
 |:---|:---|---:|:---|
@@ -62,6 +57,10 @@ comfy node install nanfeng-h3-comfyui-offline@1.0.3 --mode local --no-deps --exi
 | [南风H3 V10 多参视频生成](docs-cn/ports-03.md#node-25) | `NanFengH3MultiReferenceGeneratorV10` | 172 / 0 | `IMAGE` · `AUDIO` |
 | [南风H3 V8 UniBlockSwap延迟安装](docs-cn/ports-03.md#node-26) | `NanFengH3ApplyUniBlockSwap` | 3 / 0 | `MODEL` |
 | [南风H3 原图比例画布尺寸](docs-cn/ports-03.md#node-27) | `NanFengH3ImageCanvasSize32` | 2 / 0 | `INT` |
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 

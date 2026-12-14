@@ -1,4 +1,4 @@
-# nanfeng-h3-comfyui · 接线图册
+# Nanfeng H3 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3NativeAudioLock`　·　菜单 `MiniMax H3/Native Audio`
 
-```mermaid
-flowchart LR
-    N["MiniMaxH3NativeAudioLock"]
-    A["model · MODEL<br/>av_latent · LATENT<br/>audio_vae · VAE<br/>audio · AUDIO"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>av_latent · LATENT<br/>exact_audio · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMaxH3NativeAudioLock · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ClearUpscalerCacheResident`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3ClearUpscalerCacheResident"]
-    A["latent · LATENT<br/>conditioning · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>conditioning · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3ClearUpscalerCacheResident · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,15 +54,7 @@ flowchart LR
 
 工作流标识 `NanFengH3KJPreviewBridge`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3KJPreviewBridge"]
-    A["model · MODEL<br/>target_node_id · STRING<br/>max_resolution · INT<br/>jpeg_quality · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3KJPreviewBridge · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +72,7 @@ flowchart LR
 
 工作流标识 `NanFengH3LimitImageLongEdge`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3LimitImageLongEdge"]
-    A["image · IMAGE<br/>max_long_edge · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3LimitImageLongEdge · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -118,15 +86,7 @@ flowchart LR
 
 工作流标识 `NanFengH3LoadSecondModelAfterCleanup`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3LoadSecondModelAfterCleanup"]
-    A["unet_name · STRING<br/>weight_dtype · COMBO<br/>dependency · LATENT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3LoadSecondModelAfterCleanup · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,15 +101,7 @@ flowchart LR
 
 工作流标识 `NanFengH3LowPeakLatentUpscaler`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3LowPeakLatentUpscaler"]
-    A["latent · LATENT<br/>model_name · COMBO<br/>target_megapixels · FLOAT<br/>align · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3LowPeakLatentUpscaler · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +120,7 @@ flowchart LR
 
 工作流标识 `NanFengH3RebuildRefConditioningForUpscaledLatent`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3RebuildRefConditioningForUpscaledLatent"]
-    A["clip_name · STRING<br/>video_vae_name · STRING<br/>audio_vae_name · STRING<br/>latent · LATENT<br/>另有 18 项"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>conditioning · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3RebuildRefConditioningForUpscaledLatent · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -211,15 +155,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ReleaseBeforeLatentUpscale`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3ReleaseBeforeLatentUpscale"]
-    A["latent · LATENT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3ReleaseBeforeLatentUpscale · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,15 +168,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ReleaseBeforeSecondModel`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3ReleaseBeforeSecondModel"]
-    A["unet_name · STRING<br/>conditioning · CONDITIONING<br/>latent · LATENT"] -->|必填| N
-    N -->|输出| Z["unet_name · STRING<br/>conditioning · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3ReleaseBeforeSecondModel · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -257,15 +185,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ReleaseLatentUpscalerBeforeSecondPass`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3ReleaseLatentUpscalerBeforeSecondPass"]
-    A["latent · LATENT<br/>conditioning · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>conditioning · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3ReleaseLatentUpscalerBeforeSecondPass · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

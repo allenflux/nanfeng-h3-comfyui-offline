@@ -1,4 +1,4 @@
-# nanfeng-h3-comfyui · 接线图册
+# Nanfeng H3 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)
 
@@ -18,15 +18,7 @@
 
 工作流标识 `NanFengH3ReleaseBeforeSampling`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 条件后采样前释放显存"]
-    A["model · MODEL<br/>conditioning · CONDITIONING<br/>latent · LATENT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>conditioning · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 条件后采样前释放显存 · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `NanFengAudioPadToDuration`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 音频尾段静音补齐"]
-    A["audio · AUDIO<br/>duration · FLOAT"] -->|必填| N
-    N -->|输出| Z["AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 音频尾段静音补齐 · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `NanFengH3UpscaleForSecondPass`　·　菜单 `南风节点/视频生成`
 
-```mermaid
-flowchart LR
-    N["NanFengH3UpscaleForSecondPass"]
-    A["image · IMAGE<br/>megapixels · FLOAT<br/>method · COMBO"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3UpscaleForSecondPass · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +66,7 @@ flowchart LR
 
 工作流标识 `NanFengH3AddFinalSigmaStep`　·　菜单 `南风节点/视频生成`
 
-```mermaid
-flowchart LR
-    N["南风H3 FL2VA末段微量Sigma修复"]
-    A["sigmas · SIGMAS"] -->|必填| N
-    N -->|输出| Z["SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 FL2VA末段微量Sigma修复 · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -111,15 +79,7 @@ flowchart LR
 
 工作流标识 `NanFengH3MultiReferenceGeneratorV10`　·　菜单 `南风节点/视频生成`
 
-```mermaid
-flowchart LR
-    N["南风H3 V10 多参视频生成"]
-    A["模型 · COMBO<br/>文本编码器 · COMBO<br/>文本编码器类型 · COMBO<br/>文本编码器设备 · COMBO<br/>另有 168 项"] -->|必填| N
-    N -->|输出| Z["图像 · IMAGE<br/>音频 · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 V10 多参视频生成 · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -304,15 +264,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ApplyUniBlockSwap`　·　菜单 `南风节点/视频生成`
 
-```mermaid
-flowchart LR
-    N["南风H3 V8 UniBlockSwap延迟安装"]
-    A["model · MODEL<br/>conditioning_dependency · CONDITIONING<br/>num_blocks · INT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 V8 UniBlockSwap延迟安装 · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -327,15 +279,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ImageCanvasSize32`　·　菜单 `南风节点/视频生成`
 
-```mermaid
-flowchart LR
-    N["南风H3 原图比例画布尺寸"]
-    A["image · IMAGE<br/>megapixels · FLOAT"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 原图比例画布尺寸 · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

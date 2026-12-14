@@ -1,4 +1,4 @@
-# nanfeng-h3-comfyui · 接线图册
+# Nanfeng H3 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `NanFengH3RTXVideoSuperResolution`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3RTXVideoSuperResolution"]
-    A["images · IMAGE<br/>resize_mode · COMBO<br/>scale · FLOAT<br/>width · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3RTXVideoSuperResolution · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `NanFengH3TimedAudioVAEDecode`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3TimedAudioVAEDecode"]
-    A["samples · LATENT<br/>vae · VAE"] -->|必填| N
-    N -->|输出| Z["AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3TimedAudioVAEDecode · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `NanFengH3TimedVideoVAEDecode`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3TimedVideoVAEDecode"]
-    A["samples · LATENT<br/>vae · VAE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3TimedVideoVAEDecode · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,15 +67,7 @@ flowchart LR
 
 工作流标识 `NanFengH3TrimSigmasAtStart`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["NanFengH3TrimSigmasAtStart"]
-    A["sigmas · SIGMAS<br/>start_sigma · FLOAT"] -->|必填| N
-    N -->|输出| Z["SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![NanFengH3TrimSigmasAtStart · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,15 +81,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ReleaseBeforeConditioning`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 FL2VA条件前释放显存"]
-    A["clip · CLIP<br/>vae · VAE"] -->|必填| N
-    N -->|输出| Z["clip · CLIP<br/>vae · VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 FL2VA条件前释放显存 · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -136,15 +96,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ReleaseBeforeConditionLoaders`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 V3条件模型加载前释放显存"]
-    A["clip_name · STRING<br/>video_vae_name · STRING<br/>audio_vae_name · STRING"] -->|必填| N
-    N -->|输出| Z["clip_name · STRING<br/>video_vae_name · STRING<br/>audio_vae_name · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 V3条件模型加载前释放显存 · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +113,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ReleaseBeforeDecode`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 VAE前释放显存"]
-    A["samples · LATENT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 VAE前释放显存 · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +126,7 @@ flowchart LR
 
 工作流标识 `NanFengH3BlockOffloadPatch`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 分块处理 Block Offload"]
-    A["model · MODEL<br/>enabled · BOOLEAN<br/>blocks_to_offload · INT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 分块处理（Block Offload） · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +141,7 @@ flowchart LR
 
 工作流标识 `NanFengH3NativePrefixLoraLoader`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 原生4步LoRA加载器"]
-    A["model · MODEL<br/>lora_name · COMBO<br/>strength_model · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 原生4步LoRA加载器 · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,15 +156,7 @@ flowchart LR
 
 工作流标识 `NanFengH3ReleaseAtStart`　·　菜单 `南风节点/内部`
 
-```mermaid
-flowchart LR
-    N["南风H3 开始前释放显存"]
-    A["unet_name · STRING<br/>clip_name · STRING<br/>video_vae_name · STRING<br/>audio_vae_name · STRING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["unet_name · STRING<br/>clip_name · STRING<br/>video_vae_name · STRING<br/>audio_vae_name · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![南风H3 开始前释放显存 · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
